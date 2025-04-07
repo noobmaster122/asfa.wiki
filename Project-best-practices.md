@@ -1,1 +1,0 @@
-Project best practices
